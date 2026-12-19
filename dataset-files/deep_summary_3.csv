@@ -1,0 +1,4 @@
+sample_id,brand,manufacturer,model,android_release,sdk_int,sensor_count
+D01,vivo,vivo,V2502DA,17,37,60
+D02,Lenovo,LENOVO,TB132FU,12,31,20
+D03,Redmi,Xiaomi,25060RK16C,17,37,47

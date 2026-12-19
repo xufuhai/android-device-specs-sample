@@ -1,0 +1,20 @@
+{
+  "source_index_records": 124973,
+  "reference_sample_records": 1000,
+  "sample_brands": 50,
+  "sample_soc_or_platform_values": 642,
+  "detailed_sample_records": 3,
+  "missing_by_field": {
+    "sample_id": 0,
+    "brand": 0,
+    "model": 0,
+    "model_name": 0,
+    "manufacturer": 0,
+    "soc_or_platform": 0,
+    "android_api_reported": 0,
+    "ram": 10,
+    "display_resolution": 3,
+    "cpu_cores": 0,
+    "gpu_model": 20
+  }
+}
