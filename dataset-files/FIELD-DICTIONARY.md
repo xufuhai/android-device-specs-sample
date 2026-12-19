@@ -18,4 +18,4 @@ Blank cells indicate unavailable or omitted source values. The sample covers 20 
 
 The detailed JSON retains selected structured fields from three free reports hosted by SpecDeviceInfo. The release uses fresh sample IDs and omits report hashes, report time ranges, locale, raw CPU dumps, full build fingerprints, and unrestricted operating-system properties.
 
-Reference provenance: [Device Info HW public device reports](https://deviceinfohw.ru/devices/) normalized by [SpecDeviceInfo](https://specdeviceinfo.com/). Detailed reports: [SpecDeviceInfo sample page](https://specdeviceinfo.com/dataset/).
+Reference provenance: [SpecDeviceInfo](https://specdeviceinfo.com/). Detailed reports: [SpecDeviceInfo sample page](https://specdeviceinfo.com/dataset/).
